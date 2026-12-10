@@ -33,7 +33,7 @@ void fillMenu() {
               << "|=========================================|" << '\n'
               << "| 1 - Enter data                          |" << '\n'
               << "| 2 - Calculate                           |" << '\n'
-              << "| 3 - Back to the start (clear data)      |" << '\n'
+              << "| 3 - Clear Data                          |" << '\n'
               << "| 4 - Exit                                |" << '\n'
               << "|_________________________________________|" << '\n' << '\n';
 }
@@ -172,7 +172,7 @@ void chooseAction() {
     Params p;
     std::string choice;
     do {
-        std::cout << "| 1 - Enter | 2 - Calculate | 3 - Back | 4 - Exit |" << '\n'
+        std::cout << "| 1 - Enter | 2 - Calculate | 3 - Clear | 4 - Exit |" << '\n'
                   << "| Your choice: ";
         choice = readLine();
         std::cout << '\n';

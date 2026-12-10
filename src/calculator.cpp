@@ -21,7 +21,15 @@ double secondBranch(double x, int n) {
 }
 }
 
-double calculateY(double x, int n) { return x < -2 ? firstBranch(x, n) : secondBranch(x, n); }
+double calculateY(double x, int n) {
+    if (x < -2) {
+        return firstBranch(x, n);
+    }
+    else {
+        return secondBranch(x, n);
+    }
+     
+}
 
 double parseNumber(const std::string& line) {
     try {
@@ -33,6 +41,7 @@ double parseNumber(const std::string& line) {
         throw std::invalid_argument("Not a number");
     }
 }
+
 int parseInteger(const std::string& line) {
     try {
         std::size_t pos = 0;
@@ -44,8 +53,8 @@ int parseInteger(const std::string& line) {
     }
 }
 void validateXEnd(double xStart, double xEnd) {
-    if (!(xEnd > xStart)) {
-        std::ostringstream m; m << "Must be greater than " << xStart;
+    if (!(xEnd >= xStart)) {
+        std::ostringstream m; m << "Must be greater than or equal" << xStart;
         throw std::invalid_argument(m.str());
     }
 }

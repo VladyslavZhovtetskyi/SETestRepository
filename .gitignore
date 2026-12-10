@@ -1,8 +1,13 @@
 # compiled program
 main.exe
+tests_gtest.exe
 
 #vscode 
 .vscode/
 /.vscode/tasks.json
 /.vscode/launch.json
+/third_party
+
+
+
 
