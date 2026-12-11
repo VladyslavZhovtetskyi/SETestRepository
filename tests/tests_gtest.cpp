@@ -8,6 +8,7 @@
 // EXPECT_NO_THROW(statement) passes if the statement throws nothing.
 
 // ---------------- validateN ----------------
+// -------------------------------------------
 TEST(ValidateN, AcceptsMinimumValue2) { 
     EXPECT_NO_THROW(validateN(2)); 
 }
@@ -37,6 +38,7 @@ TEST(ValidateN, RejectsLargeNegativeValue) {
 }
 
 // ---------------- validateStep ----------------
+// ----------------------------------------------
 TEST(ValidateStep, AcceptsLargePositiveInteger) { 
     EXPECT_NO_THROW(validateStep(50.0)); 
 }
@@ -68,6 +70,7 @@ TEST(ValidateStep, RejectsLargeNegativeValue) {
 }
 
 // ---------------- validateXEnd ----------------
+// ----------------------------------------------
 TEST(ValidateXEnd, AcceptsGreaterEndValue) { 
     EXPECT_NO_THROW(validateXEnd(1.0, 5.0)); 
 }
@@ -96,6 +99,7 @@ TEST(ValidateXEnd, RejectsSmallerNegativeEndValue) {
 }
 
 // ---------------- parseNumber ----------------
+// ---------------------------------------------
 TEST(ParseNumber, ConvertsInteger) { 
     EXPECT_NEAR(parseNumber("10"), 10.0, 1e-9); 
 }
@@ -133,6 +137,7 @@ TEST(ParseNumber, RejectsInfinity) {
 }
 
 // ---------------- parseInteger ----------------
+// ----------------------------------------------
 TEST(ParseInteger, ConvertsPositiveInteger) { 
     EXPECT_EQ(parseInteger("25"), 25); 
 }
@@ -182,6 +187,7 @@ TEST(ParseInteger, RejectsValueBelowIntRange) {
 }
 
 // ---------------- calculateY ----------------
+// --------------------------------------------
 TEST(CalculateY, FirstBranchXMinus3N2) { 
     EXPECT_NEAR(calculateY(-3.0, 2), 105.0, 1e-9); 
 }

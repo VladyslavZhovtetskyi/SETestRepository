@@ -3,6 +3,7 @@
 #include <sstream>
 #include <stdexcept>
 
+// calculate first or second branch due to x_start value
 namespace {
 double firstBranch(double x, int n) {
     double result = 0;
@@ -21,6 +22,7 @@ double secondBranch(double x, int n) {
 }
 }
 
+// Function for main Calculate function
 double calculateY(double x, int n) {
     if (x < -2) {
         return firstBranch(x, n);
@@ -31,6 +33,7 @@ double calculateY(double x, int n) {
      
 }
 
+// Parse decimal numbers
 double parseNumber(const std::string& line) {
     try {
         std::size_t pos = 0;
@@ -42,6 +45,7 @@ double parseNumber(const std::string& line) {
     }
 }
 
+// Parse integer numbers
 int parseInteger(const std::string& line) {
     try {
         std::size_t pos = 0;
@@ -52,6 +56,8 @@ int parseInteger(const std::string& line) {
         throw std::invalid_argument("Not a number");
     }
 }
+
+// Parse x_end, x_start, step and N
 void validateXEnd(double xStart, double xEnd) {
     if (!(xEnd >= xStart)) {
         std::ostringstream m; m << "Must be greater than or equal" << xStart;

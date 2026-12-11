@@ -22,6 +22,7 @@ std::string readLine() {
     return line;
 }
 
+// Display menu
 void fillMenu() {
     std::cout << "|=========================================|" << '\n'
               << "| Expression No. 7 Calculation Program    |" << '\n'
@@ -38,6 +39,7 @@ void fillMenu() {
               << "|_________________________________________|" << '\n' << '\n';
 }
 
+// gets x_start
 double getXStart() {
     double value = 0;
     bool is_entered = false;
@@ -59,6 +61,7 @@ double getXStart() {
     return value;
 }
 
+// get x_end
 double getXEnd(double x_start) {
     double value = 0;
     bool is_entered = false;
@@ -81,6 +84,7 @@ double getXEnd(double x_start) {
     return value;
 }
 
+// Step
 double getStep() {
     double value = 0;
     bool is_entered = false;
@@ -103,6 +107,7 @@ double getStep() {
     return value;
 }
 
+// n
 int getN() {
     int value = 0;
     bool is_entered = false;
@@ -125,6 +130,7 @@ int getN() {
     return value;
 }
 
+// Enter data
 void enterData(Params& p) {
     p.ready = false;
     p.x_start = getXStart();
@@ -143,6 +149,7 @@ void enterData(Params& p) {
     p.ready = true;
 }
 
+// Calculate function
 void Calculate(const Params& p) {
     std::cout << "| Calculations in progress... |" << '\n' << '\n';
     std::cout << std::fixed << std::setprecision(2);
@@ -163,11 +170,13 @@ void Calculate(const Params& p) {
     std::cout << std::setprecision(6);
 }
 
+// clear data
 void clearData(Params& p) {
     p.ready = false;
     std::cout << "| The entered data was cleared. |" << '\n' << '\n';
 }
 
+// choose action(1-4)
 void chooseAction() {
     Params p;
     std::string choice;
@@ -193,6 +202,7 @@ void chooseAction() {
     } while (choice != "4");
 }
 
+// main
 int main() {
     fillMenu();
     try {
